@@ -79,16 +79,16 @@ The output Excel consists of Summary report for below indicators and the detail 
 
 
 <a name="Bat"></a>
-## How to use Bat File
-If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
-Points to check before using bat tool.
-1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.fpvalidation".
-2. copy this folder and keepo
-2. In this folder "onboarding.bat" file available. 
-3. Right click and open in notepad++.
-4. Provide the required details and then execute it.
-5. In the same folder config.properties file is also available which may contains the threshold value for calculating the Validation. Please do not delete this it will impact or raise an error during snapshot.
+## How to use the BAT script
+A script is available to execute the extension independently of the analysis and the snapshot generation. It is available with the extension. It is located in the folder where the extension is installed.
 
+Before using the script:
+Points to check before using BAT script.
+1. Open onboarding.bat in an editor;
+2. Adapt the variable values and the path to your environment;. 
+3. Save your changes.
+
+Note that there is also a file names config.properties. It defines the threshold value for checking the AEFP/AETP ratio. You should not delete this file.
 <a name="KnownIssues"></a>
 ## Known issues
 - None
@@ -105,4 +105,7 @@ Points to check before using bat tool.
 Modified validation checks
 #### Version 1.0.2
 Modified Empty Trnx validation checks
+
+#### Version 1.0.3
+Modified validation checks and added the disable mailing functionality
 
